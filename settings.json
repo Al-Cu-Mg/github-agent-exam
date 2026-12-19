@@ -1,0 +1,19 @@
+{
+  "repository": "jabrailkhalil/clickntranslate",
+  "model": "gpt://b1gv4m4vdn58mat55ggl/deepseek-v4.1-flash/latest",
+  "temperature": 0.2,
+  "max_calls": 12,
+  "max_output_tokens": 4096,
+  "data_source": "snapshot",
+  "base_commit": "9e71137bcf3461737b9633df6827d97fd8c9d0e3",
+  "goal": "read",
+  "enable_actions": false,
+  "mode": "live",
+  "lab_version": "2026-12-15-hw2-4-guide.2",
+  "system_prompt_file": "prompts/system.txt",
+  "user_prompt_files": [
+    "prompts/01-normal.txt",
+    "prompts/02-missing-data.txt",
+    "prompts/03-failure.txt"
+  ]
+}
